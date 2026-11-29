@@ -41,8 +41,13 @@
      },
      {
       "time": "10:30",
-      "disabled": false,
+      "disabled": true,
       "username": "sevgi1"
+     },     
+    {
+      "time": "10:30",
+      "disabled": false,
+      "username": "bayan"
      },
      {
       "time": "10:45",
@@ -61,8 +66,13 @@
      },
      {
       "time": "11:30",
-      "disabled": false,
+      "disabled": true,
       "username": "sevgi3"
+     },     
+    {
+      "time": "11:30",
+      "disabled": false,
+      "username": "buse1"
      },
      {
       "time": "11:45",
@@ -81,8 +91,13 @@
      },
      {
       "time": "12:30",
-      "disabled": false,
+      "disabled": true,
       "username": "sevgi2"
+     },     
+    {
+      "time": "12:30",
+      "disabled": false,
+      "username": "ozlem2"
      },
      {
       "time": "12:45",
@@ -111,8 +126,13 @@
      },
      {
       "time": "14:00",
-      "disabled": false,
+      "disabled": true,
       "username": "sevgi2"
+     },    
+    {
+      "time": "14:00",
+      "disabled": false,
+      "username": "kedi2"
      },
      {
       "time": "14:15",
@@ -121,8 +141,13 @@
      },
      {
       "time": "14:30",
-      "disabled": false,
+      "disabled": true,
       "username": "sevgi3"
+     },    
+    {
+      "time": "14:30",
+      "disabled": false,
+      "username": "kedi3"
      },
      {
       "time": "14:45",
@@ -171,8 +196,13 @@
      },
      {
       "time": "17:00",
-      "disabled": false,
+      "disabled": true,
       "username": "sevgi3"
+     },    
+    {
+      "time": "17:00",
+      "disabled": false,
+      "username": "buse1"
      },
      {
       "time": "17:15",
@@ -196,8 +226,13 @@
      },
      {
       "time": "18:15",
-      "disabled": false,
+      "disabled": true,
       "username": "sevgi1"
+     },     
+    {
+      "time": "18:15",
+      "disabled": false,
+      "username": "buse1"
      },
      {
       "time": "18:30",
@@ -281,8 +316,13 @@
      },
      {
       "time": "22:30",
-      "disabled": false,
+      "disabled": true,
       "username": "sevgi1"
+     },    
+    {
+      "time": "22:30",
+      "disabled": false,
+      "username": "buse1"
      },
      {
       "time": "22:45",
@@ -336,8 +376,13 @@
      },
      {
       "time": "01:15",
-      "disabled": false,
+      "disabled": true,
       "username": "sevgi2"
+     },    
+    {
+      "time": "01:15",
+      "disabled": false,
+      "username": "buse1"
      },
      {
       "time": "01:30",
